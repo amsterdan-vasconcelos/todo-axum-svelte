@@ -1,0 +1,9 @@
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+.env
+node_modules/
+.agents/
+.codex/
+.aws/

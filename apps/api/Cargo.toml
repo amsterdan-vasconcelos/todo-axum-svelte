@@ -1,0 +1,31 @@
+[package]
+name = "todo-api"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = "0.8.9"
+axum-server = "0.9.2"
+deadpool = { version = "0.13.1", default-features = false, features = ["managed", "rt_tokio_1"] }
+dotenvy = "0.15.7"
+serde = { version = "1.0.229", features = ["derive"] }
+thiserror = "2.0.21"
+tokio = { version = "1.54.1", features = ["macros", "rt-multi-thread", "net", "signal", "time", "sync"] }
+tower = { version = "0.5.3", features = ["util"] }
+tower-http = { version = "0.7.1", features = ["cors", "timeout", "trace"] }
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
+turso = "0.8.3"
+url = "2.5.8"
+utoipa = "6"
+utoipa-axum = "0.3"
+uuid = { version = "1.29.2", features = ["v4"] }
+
+[dev-dependencies]
+futures-util = "0.3"
+serde_json = "1.0.154"
+tempfile = "3.27.0"
+tokio = { version = "1.54.1", features = ["test-util"] }
+
+[target."cfg(unix)".dev-dependencies]
+nix = { version = "0.31.3", default-features = false, features = ["signal"] }

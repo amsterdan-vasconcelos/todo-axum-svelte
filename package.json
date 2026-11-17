@@ -1,0 +1,26 @@
+{
+    "name": "todo-rust",
+    "version": "1.0.0",
+    "description": "",
+    "scripts": {
+        "dev": "pnpm -r --parallel --filter './apps/*' run dev",
+        "dev:api": "pnpm --filter api dev",
+        "check:api": "pnpm --filter api check",
+        "test:api": "pnpm --filter api test",
+        "add:api": "pnpm --filter api run add",
+        "format:api": "pnpm --filter api run format",
+        "format:check:api": "pnpm --filter api run format:check",
+        "lint:api": "pnpm --filter api run lint",
+        "verify:api": "pnpm --filter api run verify",
+        "build:api": "pnpm --filter api run build",
+        "start:api": "pnpm --filter api run start",
+        "bench:api": "pnpm --filter api run bench",
+        "bench:db:api": "pnpm --filter api run bench:db",
+        "bench:setup:api": "pnpm --filter api run bench:setup",
+        "test:bench:api": "pnpm --filter api run test:bench"
+    },
+    "keywords": [],
+    "author": "s",
+    "license": "ISC",
+    "packageManager": "pnpm@10.34.7"
+}
